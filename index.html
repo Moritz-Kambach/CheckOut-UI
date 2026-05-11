@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="de">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Checkout</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500&family=Work+Sans&display=swap"
+    rel="stylesheet" />
+  <script src="script.js" defer></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="container">
+    <div class="left">
+      <div class="checkout">
+        <img id="back-btn" src="zuruck.png" />
+        <h1>Checkout</h1>
+      </div>
+      <h2>Payment method</h2>
+      <p class="descriptions">Choose your payment method.</p>
+
+      <div id="paypal" class="paymentmethod">
+        <div class="payment-header">
+          <div class="payment-content">
+            <div id="paypal-circle" class="circle"></div>
+            <p>Paypal</p>
+          </div>
+          <div class="payment-img">
+            <img class="img" src="paypal.png" />
+          </div>
+        </div>
+      </div>
+
+      <div id="klarna" class="paymentmethod">
+        <div class="payment-header">
+          <div class="payment-content">
+            <div id="klarna-circle" class="circle"></div>
+            <p>Klarna</p>
+          </div>
+          <div class="payment-img">
+            <img class="img" src="symbole.png" />
+          </div>
+        </div>
+      </div>
+
+      <div id="creditcard" class="paymentmethod">
+        <div class="payment-header">
+          <div class="payment-content">
+            <div id="credit-circle" class="circle"></div>
+            <p>Credit Card</p>
+          </div>
+          <div class="payment-img">
+            <img class="img" src="visa.png" />
+            <img class="img" src="Mastercard.png" />
+          </div>
+        </div>
+        <div id="creditcard-paymentdetails" class="payment-details">
+          <div class="cardname">
+            <p>Card Holder Name</p>
+            <input type="text" placeholder="Name Surname">
+          </div>
+          <div class="cardnumber">
+            <p>Card Number</p>
+            <input type="text" placeholder="XX12 1234 1234 1234 12">
+          </div>
+          <div class="expirationcvv">
+            <div class="expiration">
+              <p>Expiration</p>
+              <input type="text" placeholder="MM/YY">
+            </div>
+            <div class="cvv">
+              <p>CVV</p>
+              <input type="text" placeholder="123">
+            </div>
+          </div>
+          <div class="billingaddress">
+            <div>
+              <input id="billingAddress" type="checkbox">
+            </div>
+            <label for="billingAddress">Billing address same as payment details</label>
+
+          </div>
+        </div>
+
+      </div>
+
+      <button id="pay-btn">Choose a payment method to continue</button>
+    </div>
+
+    <div class="right">
+      <h2>Summary</h2>
+
+      <div class="image">
+        <img class="product" src="Ware.png" />
+        <div class="imagetext">
+          <div>
+            <p class="productname">SONA-1 Portable Synth</p>
+            <p class="under-txt">White ° Qty: 1</p>
+          </div>
+          <div>
+            <p id="productprice" class="productprice">$149.00</p>
+          </div>
+        </div>
+      </div>
+      <div class="informations">
+        <p class="under-txt">Estimated delivery</p>
+        <p id="shipping" class="under-txt">Free Shipping</p>
+        <p id="warrenty" class="under-txt">1-year warrenty</p>
+        <p class="descriptions">Coupon Code</p>
+      </div>
+      <div class="coupon">
+        <input id="coupon-input" class="input" type="text" placeholder="XXXX-XXXX-XXXX" />
+        <button id="apply-btn">Apply</button>
+      </div>
+      <div id="coupon-code" class="couponanzeige"></div>
+
+      <div class="pricing">
+        <div class="type">
+          <p class="under-txt">Subtotal</p>
+          <p class="under-txt">Tax (already included)</p>
+          <p id="discounttext" class="under-txt">Discount</p>
+        </div>
+
+        <div class="price">
+          <p id="subtotalprice">$149.00</p>
+          <p id="taxprice">$11.92</p>
+          <p id="discountprice">-$29.80</p>
+        </div>
+      </div>
+
+      <div class="divider"></div>
+
+      <div class="summary">
+        <p class="under-txt">Total</p>
+        <h1 id="totalprice">$131.12</h1>
+      </div>
+    </div>
+  </div>
+</body>
+
+</html>
